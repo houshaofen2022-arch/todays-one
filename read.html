@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>阅读 · 今天这一则</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="pieces.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body data-page="read">
+  <header class="mast reading">
+    <a class="brand" href="index.html">今天这一则</a>
+    <span class="imprint" lang="en">One short piece</span>
+  </header>
+  <main class="reading">
+    <article>
+      <header class="story-head">
+        <p class="meta" id="story-topic"></p>
+        <h1 id="story-title" lang="en"></h1>
+        <p class="reading-help">点带下划线的词看释义，点句末的播放键听一句。</p>
+        <p id="speech-status" class="speech-status" role="status"></p>
+      </header>
+      <div id="story" class="story" lang="en"></div>
+    </article>
+    <section class="finish" aria-label="读完之后">
+      <button type="button" class="action" id="done">读完了</button>
+      <p id="done-status" role="status"></p>
+      <form id="response">
+        <label for="thought">想留一句话吗？<span>（可选）</span></label>
+        <textarea id="thought" rows="2" maxlength="280" aria-describedby="response-help"></textarea>
+        <p id="response-help" class="reading-help">中文或英文都行，只存在这个浏览器里。</p>
+        <button type="submit" class="quiet">保存这句话</button>
+        <p id="response-status" role="status"></p>
+      </form>
+    </section>
+    <noscript><p>开启浏览器的 JavaScript 后，就能阅读这则短篇。</p></noscript>
+  </main>
+  <aside class="gloss" id="gloss" aria-label="词义" hidden>
+    <div class="gloss-copy" aria-live="polite" aria-atomic="true">
+      <strong id="gloss-word" lang="en"></strong>
+      <span id="gloss-zh"></span>
+      <span id="gloss-en" lang="en"></span>
+    </div>
+    <button type="button" id="gloss-close" class="quiet">关闭</button>
+  </aside>
+  <footer class="reading footer"><a href="index.html">回首页</a><a href="why.html">为什么这样学</a></footer>
+</body>
+</html>
