@@ -225,5 +225,49 @@ past|过了（几点几分）|after the hour`,
     overrides: {'Someone had put a sign on the door, but the rain had washed away most of the words.': {put: ['贴上', 'placed where people can see it']},
       'I chose the shortest one and added a time when I knew I’d be home.': {'i’d': ['我会', 'short for "I would"']},
       'It was the first time I’d seen him carry anything downstairs.': {'i’d': ['我曾经', 'short for "I had"']}}
+  },
+  {
+    id: 'bingham', topic: '历史 · 秘鲁', title: 'The Lost City in the Clouds',
+    intro: '1911 年，一个人在秘鲁的山上发现了一座空了几百年的石头城。',
+    text: `In 1911, an American explorer named Hiram Bingham came to Peru.
+He was looking for an old lost city.
+A farmer from a small village agreed to show him the way.
+They climbed a steep mountain path for hours.
+The air was thin, and clouds moved fast around them.
+
+At last, they came to the top of the mountain.
+When Bingham was at the top, he saw stone houses, walls, and terraces.
+The city was empty.
+No one had lived there for hundreds of years.
+Grass grew between the stones, and trees stood in the old rooms.
+
+Bingham took out his camera and took many photos.
+Later, people all over the world saw the pictures.
+Today, people call the place Machu Picchu, the city in the clouds.`,
+    words: `explorer|探险家|a person who travels to find new places
+Peru|秘鲁|a country in South America
+lost|失落的；找不到的|that no one can find
+farmer|农民|a person who works on a farm
+village|村子|a small place where people live
+agreed|同意了|said yes
+show|带路|to take someone to a place
+climbed|爬上了|went up something high
+steep|陡峭的|going up sharply
+path|小路|a narrow way through a place
+thin|稀薄的|not thick; hard to breathe
+clouds|云|white shapes in the sky
+at last|终于|in the end, after a long time
+top|山顶|the highest part of something
+stone|石头的|made of rock
+houses|房子|places where people live
+walls|墙|things that stand around a place
+terraces|台地；梯田|flat areas cut into a hill
+empty|空无一人的|with no people in it
+lived|居住过|had a home in a place
+hundreds|几百|many, about a hundred times more
+grass|草|green plants that cover the ground
+camera|相机|a machine for taking photos
+world|世界|all the countries and people on Earth
+called|把……叫做|gave a name to something`
   }
 ];
