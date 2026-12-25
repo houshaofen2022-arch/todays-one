@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#03091a">
+<title>圣诞快乐 · 一路有光</title>
+<meta name="description" content="送你一场雪山下的烟花。愿你开上喜欢的车，去看惦记了很久的风景。">
+<link rel="canonical" href="https://houshaofen2022-arch.github.io/todays-one/christmas/">
+<meta property="og:url" content="https://houshaofen2022-arch.github.io/todays-one/christmas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="圣诞快乐 · 送你一场雪山下的烟花">
+<meta property="og:image" content="https://houshaofen2022-arch.github.io/todays-one/christmas/alps.webp">
+<link rel="preload" href="serif.woff" as="font" crossorigin>
+<link rel="preload" href="alps.webp" as="image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd499' d='M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10Z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Winter;src:url(serif.woff) format('woff');font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#020613;color:#fff;font-family:"PingFang SC","Microsoft Yahei",sans-serif}
+main{position:relative;width:100%;height:100vh;height:100dvh;overflow:hidden;isolation:isolate;background:linear-gradient(#020514,#04162b 55%,#010613)}
+#photo,canvas,.shade{position:absolute;pointer-events:none}
+#photo{display:block;mask-image:linear-gradient(transparent,#000 13%,#000 92%,transparent);object-fit:fill}
+.shade,canvas{inset:0;width:100%;height:100%}
+.shade{background:linear-gradient(180deg,#0005164a,transparent 45%,transparent 74%,#000410b8),radial-gradient(ellipse at center,transparent 50%,#0105194a)}
+header,.tools,.date,button,.subtitle,.actions{display:flex;align-items:center}
+header{position:absolute;top:max(4.1vh,env(safe-area-inset-top));left:4.2%;right:4.2%;justify-content:space-between}
+.date{gap:15px;font:500 13px/1.2 Arial,sans-serif;letter-spacing:.23em;font-variant-numeric:tabular-nums}
+.date svg{width:32px;height:32px;color:#ffe4ac}
+.tools{gap:12px}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+button{color:inherit;justify-content:center;cursor:pointer;transition:background .3s,transform .25s,border-color .25s;-webkit-tap-highlight-color:transparent;touch-action:manipulation;font:inherit}
+button:focus-visible{outline:2px solid white;outline-offset:5px}
+.round{height:46px;width:46px;border:1px solid #ffffff4a;border-radius:50%;background:#08132b60;backdrop-filter:blur(8px)}
+button:hover{background:#27334470;border-color:#ffedc4;transform:translateY(-2px)}
+button:active{transform:scale(.94)}
+#music[aria-pressed=true]{color:#ffe1a4;border-color:#ffdf9869}
+#music path{transform-origin:center;animation:bar .85s ease-in-out infinite alternate;animation-play-state:paused}
+#music path:nth-child(2n){animation-delay:-.56s}#music path:nth-child(3n){animation-delay:-.2s}
+#music[aria-pressed=true] path{animation-play-state:running}
+@keyframes bar{0%{transform:scaleY(.42)}100%{transform:scaleY(1.25)}}
+.copy{position:absolute;top:20%;width:100%;text-align:center;transform:translateY(-50%);pointer-events:none;text-shadow:0 3px 20px #000a}
+h1,h2,p{margin:0;font-weight:400}
+h1{font:400 min(11.4vw,13.5vh)/1.08 Winter,'Times New Roman',serif;letter-spacing:-.045em;color:#fff9ed}
+.subtitle{justify-content:center;gap:21px;color:#ffe6b5;margin-top:2.1vh;font:500 clamp(17px,2.4vh,28px)/1.45 'Songti SC','STSong','Noto Serif CJK SC',serif;letter-spacing:.52em;text-indent:.52em}
+.subtitle:before,.subtitle:after{content:"";height:1px;width:clamp(44px,5.8vw,97px);background:linear-gradient(90deg,transparent,#edc485)}
+.subtitle:after{transform:rotate(180deg)}
+#cover{animation:enter 1.1s ease-out}
+#blessing{display:none}
+.open #cover{display:none}.open #blessing{display:block;animation:enter 1.25s both}
+@keyframes enter{from{opacity:0;transform:translateY(13px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+h2{color:#fff2d5;font:500 clamp(27px,min(5vw,7.5vh),85px)/1.4 'Songti SC',STSong,'Noto Serif CJK SC',serif;letter-spacing:.1em;text-indent:.1em}
+#blessing p{font-size:clamp(16px,2.2vh,26px);line-height:1.75;margin:1.8vh 0 0;letter-spacing:.12em;color:#fff}
+br{display:none}
+.actions{position:absolute;left:0;right:0;justify-content:center;bottom:max(7.5vh,calc(env(safe-area-inset-bottom) + 18px));gap:14px;pointer-events:none}
+.actions button{pointer-events:auto}
+#ignite{position:relative;overflow:hidden;gap:13px;height:56px;border-radius:40px;border:1px solid #f1d4a4cc;background:linear-gradient(115deg,#382820a3,#09121eda 55%,#392e2599);backdrop-filter:blur(16px);box-shadow:0 0 32px #ffc07225,inset 0 0 19px #ffdb9321;color:#ffe8bd;letter-spacing:.2em;padding:0 32px 0 35px;font-size:16px}
+#ignite svg{width:24px;height:24px;stroke-width:1.15}
+#ignite:hover{box-shadow:0 0 28px #ffce8159,inset 0 0 22px #ffcc7742}
+#ignite:after{content:"";position:absolute;inset:0;transform:translateX(-110%);background:linear-gradient(115deg,transparent 35%,#ffefc12e,transparent 65%);animation:gleam 4.5s infinite}
+@keyframes gleam{35%,100%{transform:translateX(115%)}}
+#reset{display:none;background:#050e1bc9}.open #reset{display:flex}
+output{position:absolute;top:calc(max(4.1vh,env(safe-area-inset-top)) + 52px);right:4.2%;padding:9px 15px;font-size:14px;border-radius:8px;background:#122238ed;max-width:90%;overflow-wrap:anywhere;user-select:all}
+output:empty{display:none}
+@media(max-aspect-ratio:4/5){
+header{left:5.5%;right:5.5%;top:max(3.2vh,calc(env(safe-area-inset-top) + 10px))}
+.date{font-size:11px;gap:9px}.date svg{width:26px;height:26px}.tools{gap:9px}.round{width:42px;height:42px}
+.copy{top:23%}h1{font-size:12.6vw}.subtitle{font-size:18px;margin-top:1.65vh;gap:12px}
+h2{font-size:8vw}br{display:inline}#blessing p{margin-top:1vh;letter-spacing:.08em}
+.actions{bottom:max(9vh,calc(env(safe-area-inset-bottom) + 16px))}#ignite{height:53px;font-size:16px}
+}
+@media(max-height:510px) and (orientation:landscape){
+header{top:12px;left:3%;right:3%}.date{font-size:10px;gap:7px}.date svg{width:23px}.round{height:38px;width:38px}
+.copy{top:19%}h1{font-size:min(12vh,7.7vw)}.subtitle{font-size:14px;margin-top:1vh}
+.actions{bottom:4%}#ignite{height:40px;font-size:14px;padding:0 21px}#blessing p{font-size:14px;margin-top:1vh}
+}
+@media(prefers-reduced-motion:reduce){*,:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="stage">
+<img id="photo" src="alps.webp" fetchpriority="high" alt="冰湖倒映着银灰色跑车的红色尾灯，金色圣诞树在雪山下闪耀">
+<div class="shade"></div><canvas id="sky" aria-hidden="true"></canvas>
+<header>
+<div class="date"><svg viewBox="0 0 32 32" stroke-width="1.25" aria-hidden="true"><g id="arm"><path d="M16 16V1m-4 4 4 4 4-4m-7 7 3 3 3-3"/></g><use href="#arm" transform="rotate(60 16 16)"/><use href="#arm" transform="rotate(120 16 16)"/><use href="#arm" transform="rotate(180 16 16)"/><use href="#arm" transform="rotate(240 16 16)"/><use href="#arm" transform="rotate(300 16 16)"/></svg>DEC 25, 2026</div>
+<div class="tools">
+<button id="music" class="round" aria-label="播放音乐" aria-pressed="false" title="播放音乐"><svg viewBox="0 0 24 24"><path d="M3 10v4"/><path d="M7.5 6v12"/><path d="M12 2v20"/><path d="M16.5 7v10"/><path d="M21 9v6"/></svg></button>
+<button id="share" class="round" aria-label="分享祝福" title="分享祝福"><svg viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M6 10H4a1 1 0 0 0-1 1v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8a1 1 0 0 0-1-1h-2"/></svg></button>
+</div>
+</header>
+<div class="copy" aria-live="polite">
+<div id="cover"><h1 lang="en">Merry Christmas</h1><p class="subtitle">圣诞快乐</p></div>
+<div id="blessing"><h2>愿你一路有光</h2><p>愿你开上喜欢的车，<br>去看惦记了很久的风景。</p></div>
+</div>
+<div class="actions">
+<button id="reset" class="round" aria-label="返回封面" title="返回封面"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.2 7M3 4v7h7"/></svg></button>
+<button id="ignite"><svg viewBox="0 0 24 24"><path d="M10 3Q11 12 19 13Q11 14 10 23Q9 14 1 13Q9 12 10 3Z"/><path d="M19 1Q19.5 5 23 5.5Q19.5 6 19 10Q18.5 6 15 5.5Q18.5 5 19 1Z"/></svg><span>点亮圣诞夜</span></button>
+</div>
+<output></output>
+<audio src="drive.mp3" loop preload="none"></audio>
+</main>
+<script src="winter.js"></script>
+</body></html>
